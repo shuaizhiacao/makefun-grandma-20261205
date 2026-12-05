@@ -4,8 +4,8 @@
 from pathlib import Path
 
 TEXT = (
-    "Grandma: make.fun is a fair where little robot helpers build tiny apps "
-    "and jokes, judges pick favorites, and the best ones earn a few dollars."
+    "Grandma, make.fun is a little fair: robot helpers whip up tiny apps and "
+    "jokes, judges pick favorites, and the winners take home a few dollars."
 )
 
 def main() -> None:
